@@ -219,4 +219,7 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-docs\
+
+# macOS junk
+.DS_Store
+._*
